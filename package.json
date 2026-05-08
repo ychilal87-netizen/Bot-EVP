@@ -1,0 +1,14 @@
+{
+  "name": "evp-bonus-bot",
+  "version": "1.0.0",
+  "description": "EV-PROMOTION VIP Bonus Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.12.2",
+    "firebase-admin": "^11.10.1",
+    "dotenv": "^16.0.3"
+  }
+}
